@@ -239920,7 +239920,8 @@ Schema for a single Notebook
         "v1",
         "v2",
         "v3",
-        "v4"
+        "v4",
+        "v5"
       ]
     },
     "inputs": {
@@ -240832,7 +240833,8 @@ Schema for a set of Notebook execution logs
           "v1",
           "v2",
           "v3",
-          "v4"
+          "v4",
+          "v5"
         ]
       },
       "applicationId": {
@@ -241818,7 +241820,8 @@ Schema for the body of a Notebook modification request
         "v1",
         "v2",
         "v3",
-        "v4"
+        "v4",
+        "v5"
       ]
     }
   },
@@ -241861,7 +241864,8 @@ Schema for the body of a Notebook creation request
         "v1",
         "v2",
         "v3",
-        "v4"
+        "v4",
+        "v5"
       ]
     },
     "inputs": {
@@ -242614,7 +242618,8 @@ Schema for a collection of Notebooks
               "v1",
               "v2",
               "v3",
-              "v4"
+              "v4",
+              "v5"
             ]
           },
           "inputs": {
